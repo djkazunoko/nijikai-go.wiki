@@ -6,7 +6,7 @@
 * Tailwind CSS
 * Slim
 ## データベース
-* PostgreSQL
+* PostgreSQL：16.1
 ## テストフレームワーク
 * RSpec
 ## Linter/Formatter
