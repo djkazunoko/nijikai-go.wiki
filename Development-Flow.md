@@ -14,13 +14,13 @@ $ git pull origin main
 ```
 $ git checkout -b <ブランチ名>
 ```
-- [Branch Naming Rules · djkazunoko/nijikaigo Wiki](https://github.com/djkazunoko/nijikaigo/wiki/Branch-Naming-Rules)
+- [Branch Naming Rules · djkazunoko/nijikai-go Wiki](https://github.com/djkazunoko/nijikai-go/wiki/Branch-Naming-Rules)
 
 ## 4. コードを書く
 
 ## 5. commitする
 コミットメッセージの例：`feat: 〇〇なため、△△を追加 (#12)`
-- [Commit Message Format · djkazunoko/nijikaigo Wiki](https://github.com/djkazunoko/nijikaigo/wiki/Commit-Message-Format)
+- [Commit Message Format · djkazunoko/nijikai-go Wiki](https://github.com/djkazunoko/nijikai-go/wiki/Commit-Message-Format)
 
 ## 6. テストとlintを実行する
 テストを実行する
