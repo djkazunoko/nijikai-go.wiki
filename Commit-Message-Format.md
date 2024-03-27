@@ -8,7 +8,7 @@ type(scope): subject (#issue number)
 - scopeは任意、他は必須
 - whyは無理して書かなくてもいい(その場合はwhyをissueに詳しく書く)
 
-[コミットメッセージの書き方を調べる · Issue #22 · djkazunoko/nijikaigo](https://github.com/djkazunoko/nijikaigo/issues/22)
+[コミットメッセージの書き方を調べる · Issue #22 · djkazunoko/nijikai-go](https://github.com/djkazunoko/nijikai-go/issues/22)
 
 ## type
 - feat: 機能追加
