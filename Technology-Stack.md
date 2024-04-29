@@ -1,6 +1,6 @@
 ## バックエンド
 * Ruby：3.3.0
-* Ruby on Rails：7.1.2
+* Ruby on Rails：7.1
 ## フロントエンド
 * Hotwire
 * Tailwind CSS
