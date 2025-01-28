@@ -1,0 +1,1 @@
+- [進捗報告(1/22~1/28) #108](https://github.com/djkazunoko/nijikai-go/issues/108)
