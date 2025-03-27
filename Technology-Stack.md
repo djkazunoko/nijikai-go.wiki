@@ -6,14 +6,12 @@
 * Tailwind CSS
 * Slim
 ## データベース
-* PostgreSQL：16.1
+* PostgreSQL
 ## テストフレームワーク
 * RSpec
 ## Linter/Formatter
 * RuboCop
 * Slim-Lint
-* ESLint
-* Prettier
 ## インフラ
 * Fly.io
 ## CI/CD
