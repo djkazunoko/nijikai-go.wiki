@@ -1,5 +1,5 @@
 ## バックエンド
-* Ruby：3.3.0
+* Ruby：3.4.2
 * Ruby on Rails：7.1
 ## フロントエンド
 * Hotwire
