@@ -9,3 +9,4 @@
 - [進捗報告(3/19~3/25) #141](https://github.com/djkazunoko/nijikai-go/issues/141)
 - [進捗報告(3/26~4/1) #149](https://github.com/djkazunoko/nijikai-go/issues/149)
 - [進捗報告(4/2~4/8) #162](https://github.com/djkazunoko/nijikai-go/issues/162)
+- [進捗報告(4/9~4/16) #170](https://github.com/djkazunoko/nijikai-go/issues/170)
